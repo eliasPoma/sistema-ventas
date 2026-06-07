@@ -1,0 +1,16 @@
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #f8f9fa;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
